@@ -1,6 +1,4 @@
-<!-- Banner opcional: sube una imagen a este repo y descomenta la línea de abajo
 <img src="banner.png" alt="Angel David Soto Delgado - Fullstack Developer" width="100%" />
--->
 
 ## Hey, I'm David! 👋
 
