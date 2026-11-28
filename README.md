@@ -7,7 +7,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portafolio-nu-teal.vercel.app/)
 [![Followers](https://img.shields.io/github/followers/DavidSotoo?style=for-the-badge&logo=github&logoColor=white&color=181717&labelColor=181717)](https://github.com/DavidSotoo?tab=followers)
 
-- 🚀 **Fullstack MERN Developer** from Guadalajara, Jalisco, Mexico 🇲🇽
+- 🚀 **Fullstack MERN Developer** from Guadalajara, Jalisco, Mexico
 - 💼 Freelance since 2024, taking web projects from requirements gathering to production
 - 🎓 Computer Engineering student at **Universidad de Guadalajara (CUCEI)**
 - 🔐 **Ethical Hacker** certified by Cisco Networking Academy
