@@ -1,18 +1,18 @@
 <img src="banner.png" alt="Angel David Soto Delgado - Fullstack Developer" width="100%" />
 
-## Hey, I'm David! 👋
+## Hey, I'm David!
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/angel-soto-dev/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:angelstoodelgado@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portafolio-nu-teal.vercel.app/)
 [![Followers](https://img.shields.io/github/followers/DavidSotoo?style=for-the-badge&logo=github&logoColor=white&color=181717&labelColor=181717)](https://github.com/DavidSotoo?tab=followers)
 
-- 🚀 **Fullstack MERN Developer** from Guadalajara, Jalisco, Mexico
-- 💼 Freelance since 2024, taking web projects from requirements gathering to production
-- 🎓 Computer Engineering student at **Universidad de Guadalajara (CUCEI)**
-- 🔐 **Ethical Hacker** certified by Cisco Networking Academy
-- 🌐 Visit my [personal website](https://portafolio-nu-teal.vercel.app/)
-- 📫 Reach me at **angelstoodelgado@gmail.com**
+**Fullstack MERN Developer** based in Guadalajara, Jalisco, Mexico. Freelance since 2024, taking web projects from requirements gathering to production deployment. I build for real businesses, not demos.
+
+- Computer Engineering student at **Universidad de Guadalajara (CUCEI)**
+- **Ethical Hacker** certified by Cisco Networking Academy
+- Currently working with React, Node and Prisma on monorepo architectures
+- Open to freelance and full-time roles
 
 ### Tech Stack
 
@@ -31,13 +31,6 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-### GitHub Stats
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=DavidSotoo&theme=tokyonight&hide_border=true)](https://github.com/DavidSotoo)
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DavidSotoo&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)](https://github.com/DavidSotoo)
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DavidSotoo&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)](https://github.com/DavidSotoo)
-
 ### Featured Projects
 
 | Project | What it does | Stack |
@@ -48,6 +41,9 @@
 | [**MesaYA**](https://github.com/DavidSotoo/MesaYA) | Restaurant reservations with dynamic time-slot availability and a JWT/Bcrypt admin panel | MERN, Vite, Tailwind |
 | [**leakwatch**](https://github.com/DavidSotoo/leakwatch) | CLI scanner for exposed secrets in Git repos using pattern matching and Shannon entropy | Python |
 
----
+### GitHub Stats
 
-<sub>Open to freelance and full-time roles. I usually reply within 24 hours.</sub>
+[![GitHub Streak](https://streak-stats.demolab.com?user=DavidSotoo&theme=tokyonight&hide_border=true)](https://github.com/DavidSotoo)
+
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DavidSotoo&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)](https://github.com/DavidSotoo)
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DavidSotoo&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true)](https://github.com/DavidSotoo)
